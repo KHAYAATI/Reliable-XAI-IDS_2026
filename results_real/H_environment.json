@@ -1,0 +1,22 @@
+{
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 8,
+  "timestamp": "2026-12-08 23:50:48",
+  "ram_gb": 54.75,
+  "v_numpy": "2.4.6",
+  "v_pandas": "2.2.3",
+  "v_sklearn": "1.6.1",
+  "v_torch": "2.14.1+cu130",
+  "v_captum": "0.9.0",
+  "v_shap": "0.54.1",
+  "v_lime": "unknown",
+  "v_xgboost": "3.4.1",
+  "v_lightgbm": "4.6.0",
+  "v_scipy": "1.16.3",
+  "cuda_available": true,
+  "gpu_name": "Tesla T4",
+  "gpu_mem_gb": 15.64,
+  "cuda_version": "13.0"
+}

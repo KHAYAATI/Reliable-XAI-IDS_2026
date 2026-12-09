@@ -1,0 +1,6 @@
+steps,baseline,method,n_explained,runtime_s,ms_per_sample,background_size,seed,device,note,nsamples,background_windows,grouping,num_samples,kernel_width,control
+64.0,train-background mean,ig,200,0.20746788199994626,1.0373394099997313,30,0,cuda,,,,,,,
+,train-background mean,deeplift,200,0.010773693999908573,0.05386846999954287,30,0,cuda,nonlinearities inside nn.LSTM/nn.GRU are traversed with gradients by Captum,,,,,,
+,,shap_kernel,200,2.5952796090004995,12.976398045002497,30,0,cuda,,256.0,30.0,feature across time,,,
+,,lime,200,1.1119189099999858,5.559594549999929,30,0,cuda,,,,,500.0,default 0.75*sqrt(T*d),
+,,random,200,0.00011846999950648751,0.0005923499975324376,30,0,cuda,,,,,,,uniform random ranking

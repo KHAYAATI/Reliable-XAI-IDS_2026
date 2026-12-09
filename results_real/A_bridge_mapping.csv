@@ -1,0 +1,9 @@
+bridge_feature,UNSW-NB15 (Argus/Bro),TON_IoT (Zeek),confidence,note
+duration_s,dur,duration,exact,seconds in both
+src_bytes,sbytes,src_ip_bytes,approximate,Argus transaction bytes vs Zeek IP-level bytes; alternative: Zeek payload bytes (src_bytes)
+dst_bytes,dbytes,dst_ip_bytes,approximate,as above
+src_pkts,spkts,src_pkts,exact,packets originator->responder
+dst_pkts,dpkts,dst_pkts,exact,packets responder->originator
+proto,"xProt (4=tcp, 2=udp)",proto,exact,"{tcp, udp, other}"
+service,"xServ (coded, 999='-')",service,converted,"{none, dns, http, ftp, ssl, other}"
+state,xState (Argus state),conn_state (Zeek),approximate,"coarse {complete, no_reply, rejected, partial}: FIN/SF=complete; INT,REQ/S0=no_reply; RST/REJ,RST*=rejected; rest=partial"

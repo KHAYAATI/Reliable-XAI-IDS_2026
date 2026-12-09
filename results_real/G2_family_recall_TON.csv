@@ -1,0 +1,151 @@
+protocol,space,model,family,support,recall
+random,native,gtt,Benign (specificity),7500,0.9916
+random,native,gtt,injection,3059,0.9996730957829356
+random,native,gtt,dos,3045,0.9970443349753695
+random,native,gtt,ddos,3031,0.9937314417683932
+random,native,gtt,password,3011,0.9996678844237795
+random,native,gtt,backdoor,2970,0.9986531986531987
+random,native,gtt,xss,2968,0.9973045822102425
+random,native,gtt,scanning,2960,0.9996621621621622
+random,native,gtt,ransomware,2955,0.9986463620981387
+random,native,gtt,mitm,158,0.9556962025316456
+random,native,xgboost,Benign (specificity),7500,0.9946666666666667
+random,native,xgboost,injection,3059,0.9993461915658712
+random,native,xgboost,dos,3045,0.9990147783251232
+random,native,xgboost,ddos,3031,0.9973606070603761
+random,native,xgboost,password,3011,0.9996678844237795
+random,native,xgboost,backdoor,2970,0.9986531986531987
+random,native,xgboost,xss,2968,0.9996630727762803
+random,native,xgboost,scanning,2960,0.9996621621621622
+random,native,xgboost,ransomware,2955,1.0
+random,native,xgboost,mitm,158,0.9556962025316456
+random,native,rf,Benign (specificity),7500,0.9946666666666667
+random,native,rf,injection,3059,0.9993461915658712
+random,native,rf,dos,3045,0.9990147783251232
+random,native,rf,ddos,3031,0.9950511382382052
+random,native,rf,password,3011,1.0
+random,native,rf,backdoor,2970,0.9986531986531987
+random,native,rf,xss,2968,1.0
+random,native,rf,scanning,2960,1.0
+random,native,rf,ransomware,2955,0.9986463620981387
+random,native,rf,mitm,158,0.9620253164556962
+random,bridge,gtt,Benign (specificity),7500,0.9934666666666667
+random,bridge,gtt,injection,3059,0.9990192873488069
+random,bridge,gtt,dos,3045,0.9970443349753695
+random,bridge,gtt,ddos,3031,0.9897723523589574
+random,bridge,gtt,password,3011,0.9986715376951179
+random,bridge,gtt,backdoor,2970,0.9986531986531987
+random,bridge,gtt,xss,2968,0.9986522911051213
+random,bridge,gtt,scanning,2960,0.9993243243243243
+random,bridge,gtt,ransomware,2955,0.9939086294416244
+random,bridge,gtt,mitm,158,0.9177215189873418
+random,bridge,xgboost,Benign (specificity),7500,0.9916
+random,bridge,xgboost,injection,3059,0.9993461915658712
+random,bridge,xgboost,dos,3045,0.999671592775041
+random,bridge,xgboost,ddos,3031,0.9930715935334873
+random,bridge,xgboost,password,3011,0.9993357688475589
+random,bridge,xgboost,backdoor,2970,0.9986531986531987
+random,bridge,xgboost,xss,2968,0.9993261455525606
+random,bridge,xgboost,scanning,2960,0.9996621621621622
+random,bridge,xgboost,ransomware,2955,1.0
+random,bridge,xgboost,mitm,158,0.9493670886075949
+random,bridge,rf,Benign (specificity),7500,0.9965333333333334
+random,bridge,rf,injection,3059,0.9993461915658712
+random,bridge,rf,dos,3045,0.9980295566502463
+random,bridge,rf,ddos,3031,0.9904322005938634
+random,bridge,rf,password,3011,0.9990036532713384
+random,bridge,rf,backdoor,2970,0.9986531986531987
+random,bridge,rf,xss,2968,0.9993261455525606
+random,bridge,rf,scanning,2960,0.9993243243243243
+random,bridge,rf,ransomware,2955,0.9939086294416244
+random,bridge,rf,mitm,158,0.9113924050632911
+dedup_random,native,gtt,Benign (specificity),3545,0.9923836389280677
+dedup_random,native,gtt,injection,3023,0.9973536222295732
+dedup_random,native,gtt,password,2260,0.9986725663716814
+dedup_random,native,gtt,ddos,1783,0.997195737521032
+dedup_random,native,gtt,xss,1271,0.996852871754524
+dedup_random,native,gtt,dos,993,0.9939577039274925
+dedup_random,native,gtt,scanning,675,0.997037037037037
+dedup_random,native,gtt,backdoor,276,1.0
+dedup_random,native,gtt,mitm,149,0.9463087248322147
+dedup_random,native,gtt,ransomware,40,0.925
+dedup_random,native,xgboost,Benign (specificity),3545,0.9949224259520452
+dedup_random,native,xgboost,injection,3023,0.9993384055573933
+dedup_random,native,xgboost,password,2260,0.9991150442477876
+dedup_random,native,xgboost,ddos,1783,0.9983174425126192
+dedup_random,native,xgboost,xss,1271,0.999213217938631
+dedup_random,native,xgboost,dos,993,0.998992950654582
+dedup_random,native,xgboost,scanning,675,1.0
+dedup_random,native,xgboost,backdoor,276,1.0
+dedup_random,native,xgboost,mitm,149,0.9798657718120806
+dedup_random,native,xgboost,ransomware,40,0.975
+dedup_random,native,rf,Benign (specificity),3545,0.9937940761636107
+dedup_random,native,rf,injection,3023,0.9983460138934833
+dedup_random,native,rf,password,2260,0.9991150442477876
+dedup_random,native,rf,ddos,1783,0.9977565900168256
+dedup_random,native,rf,xss,1271,0.999213217938631
+dedup_random,native,rf,dos,993,0.9979859013091642
+dedup_random,native,rf,scanning,675,1.0
+dedup_random,native,rf,backdoor,276,1.0
+dedup_random,native,rf,mitm,149,0.9463087248322147
+dedup_random,native,rf,ransomware,40,0.975
+dedup_random,bridge,gtt,Benign (specificity),3545,0.9901269393511989
+dedup_random,bridge,gtt,injection,3023,0.99801521667218
+dedup_random,bridge,gtt,password,2260,0.9995575221238938
+dedup_random,bridge,gtt,ddos,1783,0.9966348850252383
+dedup_random,bridge,gtt,xss,1271,0.992918961447679
+dedup_random,bridge,gtt,dos,993,0.9909365558912386
+dedup_random,bridge,gtt,scanning,675,0.9940740740740741
+dedup_random,bridge,gtt,backdoor,276,1.0
+dedup_random,bridge,gtt,mitm,149,0.9194630872483222
+dedup_random,bridge,gtt,ransomware,40,0.975
+dedup_random,bridge,xgboost,Benign (specificity),3545,0.995768688293371
+dedup_random,bridge,xgboost,injection,3023,0.9970228250082699
+dedup_random,bridge,xgboost,password,2260,0.9977876106194691
+dedup_random,bridge,xgboost,ddos,1783,0.997195737521032
+dedup_random,bridge,xgboost,xss,1271,0.996066089693155
+dedup_random,bridge,xgboost,dos,993,0.9919436052366566
+dedup_random,bridge,xgboost,scanning,675,0.9985185185185185
+dedup_random,bridge,xgboost,backdoor,276,1.0
+dedup_random,bridge,xgboost,mitm,149,0.9060402684563759
+dedup_random,bridge,xgboost,ransomware,40,0.975
+dedup_random,bridge,rf,Benign (specificity),3545,0.995768688293371
+dedup_random,bridge,rf,injection,3023,0.9973536222295732
+dedup_random,bridge,rf,password,2260,0.9969026548672566
+dedup_random,bridge,rf,ddos,1783,0.9966348850252383
+dedup_random,bridge,rf,xss,1271,0.998426435877262
+dedup_random,bridge,rf,dos,993,0.9939577039274925
+dedup_random,bridge,rf,scanning,675,0.9985185185185185
+dedup_random,bridge,rf,backdoor,276,1.0
+dedup_random,bridge,rf,mitm,149,0.9261744966442953
+dedup_random,bridge,rf,ransomware,40,0.975
+host_disjoint,native,gtt,xss,19369,0.9933398729929268
+host_disjoint,native,gtt,scanning,7858,0.9994909646220412
+host_disjoint,native,gtt,ransomware,7450,0.9946308724832215
+host_disjoint,native,gtt,Benign (specificity),1776,0.9994369369369369
+host_disjoint,native,gtt,backdoor,50,0.9
+host_disjoint,native,xgboost,xss,19369,0.9813619701585007
+host_disjoint,native,xgboost,scanning,7858,0.9992364469330618
+host_disjoint,native,xgboost,ransomware,7450,0.9990604026845638
+host_disjoint,native,xgboost,Benign (specificity),1776,0.9994369369369369
+host_disjoint,native,xgboost,backdoor,50,0.9
+host_disjoint,native,rf,xss,19369,0.978212607775311
+host_disjoint,native,rf,scanning,7858,0.999618223466531
+host_disjoint,native,rf,ransomware,7450,0.9990604026845638
+host_disjoint,native,rf,Benign (specificity),1776,0.9994369369369369
+host_disjoint,native,rf,backdoor,50,0.9
+host_disjoint,bridge,gtt,xss,19369,0.9768186277040632
+host_disjoint,bridge,gtt,scanning,7858,0.9993637057775515
+host_disjoint,bridge,gtt,ransomware,7450,0.9990604026845638
+host_disjoint,bridge,gtt,Benign (specificity),1776,0.9994369369369369
+host_disjoint,bridge,gtt,backdoor,50,0.9
+host_disjoint,bridge,xgboost,xss,19369,0.9911714595487635
+host_disjoint,bridge,xgboost,scanning,7858,0.9998727411555103
+host_disjoint,bridge,xgboost,ransomware,7450,0.9990604026845638
+host_disjoint,bridge,xgboost,Benign (specificity),1776,0.9988738738738738
+host_disjoint,bridge,xgboost,backdoor,50,0.9
+host_disjoint,bridge,rf,xss,19369,0.9928235840776498
+host_disjoint,bridge,rf,scanning,7858,0.9997454823110206
+host_disjoint,bridge,rf,ransomware,7450,0.9990604026845638
+host_disjoint,bridge,rf,Benign (specificity),1776,0.9988738738738738
+host_disjoint,bridge,rf,backdoor,50,0.9

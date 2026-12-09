@@ -1,0 +1,30 @@
+classical:
+  logreg: {C: 1.0, max_iter: 2000, class_weight: balanced}
+  dtree: {max_depth: 20, class_weight: balanced}
+  rf: {n_estimators: 300, n_jobs: -1, class_weight: balanced_subsample}
+  extratrees: {n_estimators: 300, n_jobs: -1, class_weight: balanced}
+  xgboost: {n_estimators: 400, max_depth: 8, learning_rate: 0.1, subsample: 0.8, colsample_bytree: 0.8, tree_method: hist}
+  lightgbm: {n_estimators: 400, num_leaves: 63, learning_rate: 0.05, class_weight: balanced, verbose: -1}
+  mlp: {hidden_layer_sizes: [128, 64], max_iter: 200, early_stopping: true}
+
+deep:
+  common: {epochs: 60, batch_size: 512, lr: 0.001, weight_decay: 0.0001, patience: 8, dropout: 0.2}
+  cnn: {channels: [32, 64], kernel: 3}
+  lstm: {hidden: 128, layers: 2}
+  gru: {hidden: 128, layers: 2}
+  bilstm: {hidden: 64, layers: 2}
+  cnn_lstm: {channels: [64, 128, 256], kernel: 3, hidden: 128, layers: 2}    # original manuscript backbone
+  cnn_gru: {channels: [64, 128, 256], kernel: 3, hidden: 128, layers: 2}
+  transformer: {d_model: 64, nhead: 4, layers: 2, ff: 128}
+  # Proposed: Gated Temporal-Tabular network with domain-adversarial regularisation
+  gtt: {tab_hidden: 128, tab_blocks: 2, rnn_hidden: 128, fusion: gated, domain_adversarial: true, grl_lambda: 0.3}
+
+original_reproduction:
+  window_length: 10
+  stride: 10
+  epochs: 100
+  patience: 10
+  batch_size: 256
+  lr: 0.001
+  dropout: 0.3
+  threshold: 0.5

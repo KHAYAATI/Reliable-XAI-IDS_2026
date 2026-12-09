@@ -1,0 +1,101 @@
+# Dataset registry. Record counts, feature counts and class distributions are NOT written here:
+# they are computed from the files you download (notebook 02) and saved to results/metrics/dataset_inventory.csv.
+# Licences and download pages must be checked by the user at download time ([VERIFY] marks).
+#
+# family:
+#   cic        -> CICFlowMeter CSV exports (Level A reproduction of the original manuscript)
+#   netflow    -> UQ NetFlow-v3 (nProbe) exports sharing one feature schema (Level B/C cross-corpus)
+#   native     -> dataset-specific schema, evaluated in-domain only (Level B)
+
+root_dir: data/raw
+
+datasets:
+  CICIDS2017:
+    family: cic
+    official_page: https://www.unb.ca/cic/datasets/ids-2017.html
+    paper: "Sharafaldin et al., ICISSP 2018"          # [VERIFY]
+    known_issues: "Labelling/flow-construction errors documented by Engelen et al. 2021 (doi:10.1109/SPW53761.2021.00009); use the corrected release where possible."
+    path_glob: CICIDS2017/*.csv
+    label_col: Label
+    benign_values: [BENIGN, Benign]
+    timestamp_col: Timestamp
+    src_ip_col: Source IP
+    dst_ip_col: Destination IP
+    src_port_col: Source Port
+    dst_port_col: Destination Port
+    protocol_col: Protocol
+    flow_id_col: Flow ID
+    licence: "[VERIFY on official page]"
+
+  CSE-CIC-IDS2018:
+    family: cic
+    official_page: https://www.unb.ca/cic/datasets/ids-2018.html
+    paper: "Sharafaldin et al., ICISSP 2018"          # [VERIFY]
+    path_glob: CSE-CIC-IDS2018/*.csv
+    label_col: Label
+    benign_values: [Benign, BENIGN]
+    timestamp_col: Timestamp
+    src_ip_col: Src IP
+    dst_ip_col: Dst IP
+    src_port_col: Src Port
+    dst_port_col: Dst Port
+    protocol_col: Protocol
+    flow_id_col: Flow ID
+    licence: "[VERIFY on official page]"
+
+  CICIoT2023:
+    family: native
+    official_page: https://www.unb.ca/cic/datasets/iotdataset-2023.html
+    paper: "Neto et al., Sensors 23(13):5941, 2023, doi:10.3390/s23135941"
+    note: "Released CSVs use their own feature set and do not expose the five-tuple; the original manuscript re-extracted features from PCAPs. Provide that re-extracted CSV at CICIoT2023_reextracted/*.csv to reproduce Level A."
+    path_glob: CICIoT2023/*.csv
+    reextracted_glob: CICIoT2023_reextracted/*.csv
+    label_col: label
+    benign_values: [BenignTraffic, BENIGN, Benign]
+    licence: "[VERIFY on official page]"
+
+  # ---- NetFlow-v3 family (common nProbe schema) ----
+  NF-UNSW-NB15-v3:
+    family: netflow
+    official_page: https://staff.itee.uq.edu.au/marius/NIDS_datasets/
+    paper: "Luay et al., arXiv:2503.04404 (2025); Sarhan et al., Big Data Research 2022 doi:10.1016/j.bdr.2022.100359"
+    path_glob: NF-UNSW-NB15-v3/*.csv
+    label_col: Label
+    attack_col: Attack
+    licence: "[VERIFY on official page]"
+  NF-ToN-IoT-v3:
+    family: netflow
+    official_page: https://staff.itee.uq.edu.au/marius/NIDS_datasets/
+    path_glob: NF-ToN-IoT-v3/*.csv
+    label_col: Label
+    attack_col: Attack
+    licence: "[VERIFY on official page]"
+  NF-BoT-IoT-v3:
+    family: netflow
+    official_page: https://staff.itee.uq.edu.au/marius/NIDS_datasets/
+    path_glob: NF-BoT-IoT-v3/*.csv
+    label_col: Label
+    attack_col: Attack
+    licence: "[VERIFY on official page; confirm the v3 release exists for this corpus]"
+  NF-CICIDS2018-v3:
+    family: netflow
+    official_page: https://staff.itee.uq.edu.au/marius/NIDS_datasets/
+    path_glob: NF-CICIDS2018-v3/*.csv
+    label_col: Label
+    attack_col: Attack
+    licence: "[VERIFY on official page; confirm the v3 release exists for this corpus]"
+
+  Edge-IIoTset:
+    family: native
+    official_page: https://ieee-dataport.org/documents/edge-iiotset-new-comprehensive-realistic-cyber-security-dataset-iot-and-iiot-applications
+    paper: "Ferrag et al., IEEE Access 10:40281-40306, 2022, doi:10.1109/ACCESS.2022.3165809"
+    path_glob: Edge-IIoTset/*.csv
+    label_col: Attack_label
+    attack_col: Attack_type
+    licence: "[VERIFY on IEEE DataPort]"
+
+# Cross-corpus directions (Level C) inside the NetFlow common space.
+# Six directions = every ordered pair of three corpora with distinct capture environments.
+cross_corpus:
+  corpora: [NF-UNSW-NB15-v3, NF-ToN-IoT-v3, NF-CICIDS2018-v3]
+  include_all_ordered_pairs: true

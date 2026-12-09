@@ -1,0 +1,27 @@
+{
+  "spearman_mean_vs_knn": 0.9999999999999999,
+  "spearman_marginal_vs_knn": 0.8999999999999998,
+  "rank_by_operator": {
+    "knn_conditional": {
+      "deeplift": 2.0,
+      "ig": 3.0,
+      "lime": 5.0,
+      "random": 4.0,
+      "shap_kernel": 1.0
+    },
+    "marginal": {
+      "deeplift": 2.0,
+      "ig": 3.0,
+      "lime": 4.0,
+      "random": 5.0,
+      "shap_kernel": 1.0
+    },
+    "mean": {
+      "deeplift": 2.0,
+      "ig": 3.0,
+      "lime": 5.0,
+      "random": 4.0,
+      "shap_kernel": 1.0
+    }
+  }
+}

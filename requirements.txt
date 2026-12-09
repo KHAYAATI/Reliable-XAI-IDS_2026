@@ -1,0 +1,25 @@
+# Versions with which the tests and the full pipeline passed (Python 3.13, CPU).
+# Install the CPU build of PyTorch first: pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+# torch: installed separately (CPU build); tested with 2.15.0
+captum==0.9.0
+shap==0.54.1
+lime==0.2.0.1
+xgboost==3.4.1
+lightgbm==4.7.0
+imbalanced-learn==0.14.2
+matplotlib==3.11.2
+pyyaml==6.0.3
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel
+jupyterlab
+psutil==7.2.2
+openpyxl==3.1.5
+python-docx
+tabulate==0.10.0
+pytest
+# optional: catboost, onnx, onnxruntime

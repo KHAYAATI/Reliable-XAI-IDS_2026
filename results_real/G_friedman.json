@@ -1,0 +1,12 @@
+{
+  "friedman_stat": 20.72,
+  "p": 0.0003598218224385126,
+  "mean_ranks": {
+    "gtt": 3.8,
+    "lightgbm": 2.1,
+    "logreg": 4.6,
+    "rf": 2.1,
+    "xgboost": 2.4
+  },
+  "nemenyi_cd": 1.928987299076902
+}

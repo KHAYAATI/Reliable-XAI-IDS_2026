@@ -1,0 +1,3 @@
+corpus,records,attack_frac,native_features,bridge_features,families,sha256
+UNSW-NB15,257673,0.6390774353541117,42,16,"{""attack"": 164673, ""normal"": 93000}","{""UNSW-NB15-partition/UNSW_NB15_training-set.csv"": ""9a2cfb991d81f49e57415aa15a466df433b0026c75de0a25d1bf8e6905f24754"", ""UNSW-NB15-partition/UNSW_NB15_testing-set.csv"": ""46b708f80b598d69f5365a964ee9a5395c9d6ecd943f135b22adecf4a5c68d71""}"
+TON_IoT,211043,0.7630814573333397,30,16,"{""normal"": 50000, ""backdoor"": 20000, ""ddos"": 20000, ""dos"": 20000, ""injection"": 20000, ""password"": 20000, ""scanning"": 20000, ""ransomware"": 20000, ""xss"": 20000, ""mitm"": 1043}","{""TON_IoT-network/train_test_network.csv"": ""3019999cb8a94172c2d24bdaa5cec64ffa308768ae3835938b786eb42657405d""}"

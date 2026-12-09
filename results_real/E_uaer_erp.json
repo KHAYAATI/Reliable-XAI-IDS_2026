@@ -1,0 +1,7 @@
+{
+  "unreliable_rate_val": 0.67,
+  "unreliable_rate_test": 0.675,
+  "auroc_entropy_test": 0.5471794871794872,
+  "auroc_erp_test": 0.6916239316239317,
+  "spearman_entropy_vs_jaccard_test": -0.1941188874108102
+}

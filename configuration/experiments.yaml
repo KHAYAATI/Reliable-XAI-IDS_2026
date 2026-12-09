@@ -1,0 +1,17 @@
+levels:
+  A_reproduction: {datasets: [CICIDS2017, CSE-CIC-IDS2018, CICIoT2023], model: cnn_lstm, protocol: original}
+  B_independent: {datasets: [NF-UNSW-NB15-v3, NF-ToN-IoT-v3, NF-CICIDS2018-v3, Edge-IIoTset]}
+  C_cross_corpus: {space: netflow_common}
+
+split_protocols: [random, dedup_random, temporal, host_disjoint]
+imbalance: [none, class_weight, random_oversample, smote]
+ablations:
+  - {name: full}
+  - {name: no_temporal, window_length: 1}
+  - {name: no_tabular, tabular: false}
+  - {name: concat_fusion, fusion: concat}
+  - {name: no_domain_adv, domain_adversarial: false}
+  - {name: no_calibration, calibrate: false}
+  - {name: T4, window_length: 4}
+  - {name: T16, window_length: 16}
+  - {name: with_shortcuts, drop_shortcuts: false}

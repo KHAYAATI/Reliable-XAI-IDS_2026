@@ -1,0 +1,53 @@
+{
+ "seeds_deep": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "seeds_tree": [
+  0,
+  1,
+  2
+ ],
+ "epochs": 40,
+ "patience": 6,
+ "batch": 1024,
+ "n_alerts": 200,
+ "bg": 30,
+ "shap_nsamples": 256,
+ "lime_samples": 500,
+ "del_steps": 12,
+ "ens": 5,
+ "air_lambdas": [
+  0.0,
+  0.3,
+  1.0,
+  3.0
+ ],
+ "air_seeds": [
+  0,
+  1
+ ],
+ "rf_trees": 150,
+ "n_boot": 500,
+ "n_perm": 500,
+ "n_rep": 500,
+ "feat_perms": 4,
+ "imb_seeds": [
+  0,
+  1
+ ],
+ "port_seeds": [
+  0,
+  1,
+  2
+ ],
+ "max_train": null,
+ "cnn_max_train": 30000,
+ "cnn_epochs": 15,
+ "cnn_seeds": [
+  0
+ ]
+}

@@ -1,0 +1,6 @@
+method,ms_per_sample,device,n_explained,background_size
+ig,1.0373394099997313,cuda,200,30
+deeplift,0.0538684699995428,cuda,200,30
+shap_kernel,12.976398045002496,cuda,200,30
+lime,5.559594549999929,cuda,200,30
+random,0.0005923499975324,cuda,200,30

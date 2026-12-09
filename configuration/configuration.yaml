@@ -1,0 +1,59 @@
+# Global configuration for Reliable-XAI-IDS.
+project: Reliable-XAI-IDS
+device: auto            # auto | cpu | cuda
+results_dir: results
+figures_dir: figures
+tables_dir: tables
+checkpoints_dir: checkpoints
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]      # >= 10 seeds for the final stochastic comparison
+quick_seeds: [0, 1, 2]                      # for development runs
+
+sampling:
+  # Per-dataset cap applied AFTER grouping/splitting (never before), for tractability.
+  max_rows_per_dataset: 2000000
+  max_train_windows: 200000
+
+windowing:
+  group_key: src_ip          # src_ip | five_tuple | none
+  length: 8                  # T; swept in notebook 16 over [1, 4, 8, 16]
+  stride: 8                  # non-overlapping
+  label_rule: any            # any | majority | last
+
+splits:
+  primary: temporal          # random | temporal | host_disjoint | session_disjoint | day | dedup_random
+  val_fraction: 0.15
+  test_fraction: 0.15
+  min_attack_per_split: 50   # a split that violates this is reported and the protocol falls back
+
+features:
+  drop_identifiers: true     # IPs, ports, timestamps, flow ids, DNS ids
+  shortcut_candidates: [L4_SRC_PORT, L4_DST_PORT, MIN_TTL, MAX_TTL, TCP_WIN_MAX_IN, TCP_WIN_MAX_OUT,
+                        DNS_QUERY_ID, FLOW_START_MILLISECONDS, FLOW_END_MILLISECONDS,
+                        IPV4_SRC_ADDR, IPV4_DST_ADDR]
+  log1p_heavy_tails: true
+
+xai:
+  methods: [ig, deeplift, shap_kernel, lime, permutation, random]
+  n_explain: 500             # explained test samples per configuration
+  background_size: 100
+  shap_nsamples: 512
+  lime_num_samples: 1000
+  ig_steps: 64
+  top_k: 10
+  noise_sigma: 0.05          # stability perturbation, in standardised units
+  deletion_steps: 20
+  replacement_operators: [mean, marginal, knn_conditional]
+
+uncertainty:
+  ensemble_size: 5
+  mc_dropout_passes: 20
+  conformal_alpha: 0.05
+
+controller:
+  latency_budget_ms: 20
+  tiers: [none, fast, full]
+
+statistics:
+  n_bootstrap: 2000
+  alpha: 0.05
+  correction: holm

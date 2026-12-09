@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Reliable-XAI-IDS: data documentation, data provenance and leakage-audited evaluation of intrusion-detector explanations (faithfulness, cross-network consistency, conformal routing)"
+authors:
+  - family-names: Khayati
+    given-names: Mohamed
+    email: mohamed.khayati@usms.ac.ma
+    orcid: "https://orcid.org/0009-0002-4465-0155"
+    affiliation: "Laboratory for Information Processing and Decision Support, FSTBM, Sultan Moulay Slimane University"
+  - family-names: Bensalih
+    given-names: Mohamed
+    email: bensalih.mohamed@usms.ac.ma
+    affiliation: "LIMATI, FSA, Sultan Moulay Slimane University"
+  - family-names: Bourigue
+    given-names: Rachid
+    orcid: "https://orcid.org/0009-0002-0355-7114"
+    affiliation: "Laboratory for Information Processing and Decision Support, FSTBM, Sultan Moulay Slimane University"
+  - family-names: Ait Omar
+    given-names: Driss
+    orcid: "https://orcid.org/0000-0002-4096-8273"
+    affiliation: "Laboratory for Information Processing and Decision Support, FSTBM, Sultan Moulay Slimane University"
+  - family-names: Baslam
+    given-names: Mohamed
+    orcid: "https://orcid.org/0000-0003-4819-533X"
+    affiliation: "Laboratory for Information Processing and Decision Support, FSTBM, Sultan Moulay Slimane University"
+repository-code: "https://github.com/KHAYAATI/Reliable-XAI-IDS_2026"
+version: 2.0.0
+date-released: 2026-12-09
+license: MIT
+keywords:
+  - data documentation
+  - data provenance
+  - intrusion detection
+  - explainable artificial intelligence
+  - explanation faithfulness
+  - cross-corpus evaluation
+  - conformal risk control

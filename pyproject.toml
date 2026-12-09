@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rxids"
+version = "2.0.0"
+description = "Data documentation, data provenance and leakage-audited evaluation of intrusion-detector explanations: faithfulness, cross-network consistency (CDER) and conformal explanation routing (CER)"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "Mohamed Khayati"}, {name = "Mohamed Bensalih"}, {name = "Rachid Bourigue"}, {name = "Driss Ait Omar"}, {name = "Mohamed Baslam"}]
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "torch", "captum", "shap", "lime", "xgboost",
+                "lightgbm", "imbalanced-learn", "matplotlib", "pyyaml", "psutil"]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab", "ipykernel", "nbformat", "nbclient"]
+docs = ["python-docx", "openpyxl", "tabulate"]
+test = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/KHAYAATI/Reliable-XAI-IDS_2026"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

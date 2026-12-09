@@ -1,0 +1,26 @@
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+results_real/cache/
+results_real/preds/
+results_quick/
+figures_quick/
+results_full10/
+tests/fixture_raw/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.blg
+manuscript/*.fls
+manuscript/*.fdb_latexmk
+manuscript/*.out
+
+# kept private (not in the public repository)
+manuscript/
+submission/
+reviewer_responses/

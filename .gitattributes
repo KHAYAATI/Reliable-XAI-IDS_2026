@@ -1,0 +1,9 @@
+* text=auto
+*.ps1 text eol=crlf
+*.pdf binary
+*.png binary
+*.docx binary
+*.xlsx binary
+*.zip binary
+# result files are kept byte for byte as produced by the authors' run
+results_real/** -text
